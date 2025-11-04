@@ -1,0 +1,5 @@
+{
+  "name": "Tendances Google en Temps Réel",
+  "description": "Un tableau de bord qui affiche les sujets les plus recherchés, vérifiés par une analyse en temps réel des résultats de recherche Google et alimenté par l'IA.",
+  "requestFramePermissions": []
+}
